@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Design Tokens — Edifício Maria Alice (Construtora Prime Lar)
+   Estética: Editorial Arquitetônico Quente
+   ========================================================================== */
+
+:root {
+  /* Paleta de Cores */
+  --bg-primary: #F6F3F0;        /* Off-white quente (porcelanato & paredes claras) */
+  --bg-secondary: #EAE3DE;      /* Greige arquitetônico (referência direta ao PDF) */
+  --bg-surface: #FFFFFF;        /* Superfície elevada limpa */
+  --bg-dark: #161B1F;           /* Contraste noturno (fachada, galeria e rodapé) */
+  --bg-dark-elevated: #1F262C;  /* Cards sobre fundo escuro */
+
+  --brand-petrol: #142834;      /* Azul-petróleo oficial PRIME LAR */
+  --brand-coral: #E9504D;       /* Coral oficial "Construtora" */
+  --accent-espresso: #4B3025;   /* Marrom café das lâminas do PDF */
+  --accent-amber: #D98A3C;      /* Âmbar LED linear da fachada e marcenaria */
+  --accent-amber-soft: rgba(217, 138, 60, 0.14);
+
+  --text-primary: #1D1B1A;
+  --text-secondary: #4A433F;
+  --text-muted: #6C645E;
+  --text-on-dark: #F6F3F0;
+  --text-on-dark-muted: #B9B1AA;
+
+  --border-subtle: rgba(75, 48, 37, 0.14);
+  --border-strong: rgba(20, 40, 52, 0.24);
+  --border-on-dark: rgba(246, 243, 240, 0.14);
+
+  /* Tipografia */
+  --font-display: 'Outfit', 'Montserrat', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Escala Fluida */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.5rem, 2.4vw, 2rem);
+  --text-3xl: clamp(1.85rem, 3.2vw, 2.75rem);
+  --text-hero: clamp(2.4rem, 5vw, 4.35rem);
+
+  /* Espaçamento e Grid */
+  --container-max: 1240px;
+  --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+  --section-pad-y: clamp(4rem, 7.5vw, 6.5rem);
+
+  /* Raios e Elevação */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 4px 16px rgba(22, 27, 31, 0.06);
+  --shadow-md: 0 14px 36px rgba(22, 27, 31, 0.10);
+  --shadow-lg: 0 24px 60px rgba(22, 27, 31, 0.18);
+
+  /* Transições */
+  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 600ms;
+
+  /* Z-index */
+  --z-header: 40;
+  --z-floating: 45;
+  --z-drawer: 60;
+  --z-modal: 80;
+}
